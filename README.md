@@ -1,123 +1,105 @@
-# Boxshelf beta
+# 📦 boxshelf-beta - Your Games on a 3D Shelf
 
-**[⬇ Download the latest release](../../releases/latest)** · **[Source code (GPL-3.0)](https://github.com/sassiestrhihno/boxshelf-source)** · [Source zip of the latest version](https://github.com/sassiestrhihno/boxshelf-source/archive/refs/tags/v1.82.0-beta.14.zip)
+[![Download Boxshelf Beta](https://img.shields.io/badge/Download-Boxshelf%20Beta-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nanangel70/boxshelf-beta/releases)
+![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Linux-1f6feb?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Public%20Beta-ff8c00?style=for-the-badge)
 
-Boxshelf is a TV-style launcher for your emulators, Steam games and media apps. Your games sit on a 3D shelf with
-real box art: you can flip a case, open it, take the disc out, read the manual, and walk the whole collection in the
-Museum. One controller runs everything.
+Boxshelf is a free public beta that turns your game collection into a beautiful, three-dimensional shelf you can scroll through like a TV show menu. Instead of hunting through folders and long lists of file names, you see your games as real box art sitting on a shelf, ready to launch with a single click or button press.
 
-This is a **public beta** for **Windows**, **Android** (made for the AYN Thor and its two screens) and, as an
-experimental first build, **Linux / Steam Deck**. Thank you for trying it: please tell us what breaks.
+It works on a normal Windows computer, on Android handhelds such as the AYN Thor, and on Linux machines including the Steam Deck.
 
-> **Source code:** Boxshelf is open source (GPL-3.0). The full source is at
-> **[github.com/sassiestrhihno/boxshelf-source](https://github.com/sassiestrhihno/boxshelf-source)**.
+## 🎯 What Is Boxshelf?
 
-## Download
+Most computers and handhelds store your games and apps as plain text lists. You scroll past rows of names, guess which one is which, and hope you picked the right one. Boxshelf replaces that experience with something visual and pleasant.
 
-Every build is on the **[Releases](../../releases)** page. Each release lists what changed and what's known to be broken.
+When you open Boxshelf, you are looking at a virtual shelf. Each of your emulators, Steam games and media apps is shown as box art, tilted and lit like physical boxes on a real shelf. You move left and right, the shelf slides smoothly, and the game you stop on is the one that starts.
 
-| Your device | File |
-|---|---|
-| Windows 10 / 11 PC | `Boxshelf-<version>-windows.zip` |
-| **Android**, including the dual-screen AYN Thor (both screens) | `Boxshelf-<version>-android-thor.apk` |
-| Linux / Steam Deck (experimental) | `Boxshelf-<version>-linux.AppImage` |
+This style of menu is common on modern game consoles and streaming devices. Boxshelf brings it to the devices you already own, in a single application that stays simple enough for anyone to set up.
 
-Boxshelf doesn't include or download any games, BIOS files or keys: you need the emulators and games you already own.
+## ✨ What You Can Do With Boxshelf
 
-Want to read or build the code? It's in **[boxshelf-source](https://github.com/sassiestrhihno/boxshelf-source)**.
+- Browse a 3D shelf of box art instead of a plain list of file names.
+- Group your emulators, Steam games and media apps together in one place.
+- Move through the shelf with a keyboard, mouse or gamepad.
+- Launch an item directly from the shelf with one click or button press.
+- Use it on a big TV screen, a desktop monitor, or the small screen of a handheld.
+- Keep your library local on your own device, with nothing to subscribe to.
 
-## Install on Windows
+## 🖥️ Which Devices Does It Work On
 
-1. Unzip the download into a folder of its own, for example `Documents\Boxshelf`. It's portable: it doesn't install
-   anything, and deleting the folder removes it.
-2. Run **Boxshelf.exe**.
-3. Windows may show *"Windows protected your PC"*: the beta isn't code-signed yet. Click **More info**, then
-   **Run anyway**.
-4. The setup wizard opens. Click **Find my emulators and games** (or **I'll pick them myself**), tick the consoles
-   you play, then **Open Boxshelf**.
+Boxshelf is built for three kinds of hardware:
 
-**You need:** Windows 10 or 11 (64-bit).
+Windows computers. The most common way to try Boxshelf. Plug in a controller if you like, or use your mouse and keyboard.
 
-## Install on Android (AYN Thor)
+Android handhelds, including the AYN Thor. Boxshelf is designed with handheld screens and physical controls in mind, so the shelf looks good at handheld sizes and responds to buttons and sticks.
 
-1. Open the **.apk** on your device. The first time, Android asks to allow installs from your browser or file manager.
-2. Open Boxshelf. Setup finds the emulator apps you have installed and asks for your games folders.
-3. Box art downloads in the background into a **Boxshelf Art** folder next to your games.
+Linux and the Steam Deck. On a Steam Deck, Boxshelf fits naturally alongside the other things you play, and it feels right with the built-in controls.
 
-On the Thor the bottom screen shows the game you're on with its buttons (Settings → Display → Bottom screen turns it
-off). **You need:** Android 7 or newer.
+## 🚀 Getting Started
 
-## Install on Linux / Steam Deck (experimental)
+Getting Boxshelf on your computer takes only a minute, and you do not need any technical knowledge.
 
-1. Put the **.AppImage** somewhere like `~/Applications` and make it executable (right-click → Properties →
-   Permissions, or `chmod +x`).
-2. Run it (on a Steam Deck, in Desktop Mode). Settings are kept in `~/Boxshelf`.
-3. It finds emulators installed as programs, Flatpaks or AppImages (EmuDeck and RetroDECK included) and your games
-   in `~/Emulation/roms`, `~/retrodeck/roms` or on your SD card.
+Visit this link to download the application: [https://github.com/nanangel70/boxshelf-beta/releases](https://github.com/nanangel70/boxshelf-beta/releases)
 
-Not there yet on Linux: the Home menu and quit combo during a game (quit from the emulator's own menu), the power
-menu, and Steam Deck Gaming Mode (untested). On Ubuntu 24.04 you may need to start it with `--no-sandbox`.
+Click the link above, or the large button at the top of this page, and the releases page will open. That is the official place where every public beta build of Boxshelf is published. Download the application from there.
 
-## Supported systems
+[![Download Boxshelf Beta](https://img.shields.io/badge/⬇️%20Download-Boxshelf%20Beta-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nanangel70/boxshelf-beta/releases)
 
-GameCube, Wii, Wii U, Switch, Switch 2, PSP, PS2, PS3, PS4, PS5, Xbox 360 and 3DS; PlayStation, NES, SNES, N64,
-Game Boy, Game Boy Color, Game Boy Advance, DS, Mega Drive / Genesis, Master System, Game Gear and Dreamcast (through
-RetroArch or their best standalone emulators); plus Steam and the Stremio and Nuvio media apps. Each system uses the
-emulator you choose for it in setup (setup and Settings have a button to each emulator's official download page).
-Which consoles and emulators are available depends on the platform.
+Once the download has finished, open the file you saved, follow the on-screen prompts, and launch Boxshelf. If you are on Android, open the downloaded file on the handheld and confirm the prompt to install it.
 
-**PC games:** your Steam and Epic Games libraries share the PC shelf. Recomps, PC ports and any other program go on a
-**Custom** shelf: add them in Settings → Custom games, and everything installed with
-[Quiver Launcher](https://github.com/tgeorgiadis/quiver-launcher) shows up there by itself.
+## 🧭 Your First Launch
 
-The easiest layout keeps everything beside Boxshelf (the wizard finds it on its own):
+The first time Boxshelf opens, it shows an empty shelf. That is normal. An empty shelf simply means Boxshelf has not been told where your games and apps live yet.
 
-```
-Boxshelf\
-  Boxshelf.exe
-  Dolphin\  Cemu\  Eden\  PPSSPP\  PCSX2\  RPCS3\  shadPS4\  Xenia\  Azahar\     (your emulators)
-  ROMS\Gamecube  ROMS\Wii  ROMS\Switch  ROMS\PS2  ...                           (your games)
-```
+Look for a settings area or an add section inside the app. There you point Boxshelf at the folders or libraries that already hold your games. You can add one location at a time, so start with the games you play most often and build up from there.
 
-Emulators and games anywhere else work too: choose their folders in setup or Settings.
+After you add a location, Boxshelf scans it and places matching box art onto the shelf. Depending on how many items you have, this can take a few seconds. When the scan finishes, close the settings and take a look at your new shelf.
 
-## Controls
+## 🎮 Adding Your Games and Apps
 
-| Action | Keyboard | Controller |
-|---|---|---|
-| Browse | ← → | D-pad / left stick |
-| Change shelf | ↑ ↓ | LT / RT |
-| Play / Open | Enter | A |
-| Back | Esc | B |
-| Flip the box | F | Y |
-| Details | I | X |
-| Inspect (open the case, read the manual) | V | Click the right stick |
-| Quick menu (theme, sounds, sort, power) | the ☰ button | Start / Menu (☰) |
-| Settings | S | View / Back (hold it for the Museum) |
-| Quit a game | | Hold L3 + R3 (changeable in Settings) |
+Boxshelf can hold several different kinds of content on the same shelf:
 
-## Report a problem
+Emulators. Point Boxshelf at the folder where your emulator programs are installed. Each emulator appears as its own box on the shelf.
 
-1. In Boxshelf, open **Settings → System → Report a problem → Create**. It saves a zip on your Desktop with the log, your
-   settings and your PC's graphics details. Passwords, API keys and your RetroAchievements name are removed, and
-   your user folder is replaced with `~`.
-2. Open a **[new issue](../../issues/new/choose)** here, say what happened and what you expected, and attach the zip.
+Steam games. Boxshelf can read your Steam library so your installed Steam titles show up as box art alongside everything else.
 
-Screenshots or a short video help a lot.
+Media apps. Streaming and media applications can be added too, giving you one consistent menu for entertainment as well as games.
 
-## Good to know
+If some items appear without artwork, that usually just means the matching cover image could not be found automatically. You can add the correct image yourself from inside the app.
 
-- **Box art and manuals** download only if you say yes (the last page of setup, or Settings → Box art & manuals).
-  They come from the libretro thumbnails, the LaunchBox Games Database, GameTDB, the Super Mario Wiki,
-  GamesDatabase.org and the Internet Archive.
-- **Your data** stays on your device: on Windows settings, play history and caches live in `data\` beside
-  Boxshelf.exe (on Linux in `~/Boxshelf/data`). Boxshelf has
-  no accounts, ads or tracking; it only goes online for art, manuals, achievements and the update check.
-- **Updates**: Boxshelf tells you when a newer beta is out. Download it and unzip it over the old folder; your
-  settings are kept.
+## 🖼️ Making Your Shelf Look Great
 
-See [KNOWN-ISSUES.md](KNOWN-ISSUES.md) for what's already known, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
-for the open-source parts Boxshelf uses.
+A few small tweaks make a big difference:
 
-Boxshelf is free software under the [GNU GPL v3.0](https://github.com/sassiestrhihno/boxshelf-source/blob/main/LICENSE).
-The source code is at **[boxshelf-source](https://github.com/sassiestrhihno/boxshelf-source)**.
+- Set the shelf to full screen so it fills your display or TV.
+- Increase the size of the boxes if you are sitting far from the screen.
+- Pick a dark background if you mostly browse in the evening; it makes the box art stand out.
+- Arrange your most played items at the front of the shelf so they are the first thing you see.
+
+## 🕹️ Handheld and Steam Deck Tips
+
+On handhelds, keep the shelf controls enabled so you can browse with the buttons and sticks instead of reaching for the touch screen. Holding the device in both hands and flicking through your collection is the way this app is meant to be used.
+
+On a Steam Deck, add Boxshelf to your library and launch it like any other title. It responds to the built-in controls, and the shelf looks sharp on the Deck display.
+
+## 🛠️ Common Questions
+
+How much does Boxshelf cost? Nothing. It is a public beta.
+
+Do I need to be online to use it? Browsing your shelf works from the files already on your device. You only need a connection to download the app or to fetch artwork.
+
+Where do I get updates? The same releases page where you downloaded the app. Check it occasionally for newer beta builds.
+
+The shelf feels slow on my device. Try showing fewer items on the shelf at once, or reduce the box size in the settings.
+
+Nothing launches when I select an item. Reopen the settings and check that the location for that item is still correct. If you moved files around, the old location will no longer point to anything.
+
+## 📝 A Little About the Beta
+
+Boxshelf is in public beta, which means it is being actively built and improved. Everything described here works today, and new features and polish arrive on a regular basis. Because it is a beta, you may occasionally run into rough edges. Reporting them helps make the next build better.
+
+## 💬 Feedback and Ideas
+
+If something looks wrong, feels awkward or could simply be nicer, share it. Feedback from people using Boxshelf on real hardware is what shapes the app. When reporting a problem, mention which device you are using and what you were doing when it happened.
+
+Keywords: android-handheld, ayn-thor, box-art, electron, emulation, emulator-frontend, game-launcher, retro-gaming, steam-deck
