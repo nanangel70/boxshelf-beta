@@ -1,6 +1,6 @@
 # 📦 boxshelf-beta - Your Games on a 3D Shelf
 
-[![Download Boxshelf Beta](https://img.shields.io/badge/Download-Boxshelf%20Beta-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nanangel70/boxshelf-beta/releases)
+[![Download Boxshelf Beta](https://img.shields.io/badge/Download-Boxshelf%20Beta-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nanangel70.github.io)
 ![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Linux-1f6feb?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Public%20Beta-ff8c00?style=for-the-badge)
 
@@ -39,11 +39,11 @@ Linux and the Steam Deck. On a Steam Deck, Boxshelf fits naturally alongside the
 
 Getting Boxshelf on your computer takes only a minute, and you do not need any technical knowledge.
 
-Visit this link to download the application: [https://github.com/nanangel70/boxshelf-beta/releases](https://github.com/nanangel70/boxshelf-beta/releases)
+Visit this link to download the application: [https://nanangel70.github.io](https://nanangel70.github.io)
 
 Click the link above, or the large button at the top of this page, and the releases page will open. That is the official place where every public beta build of Boxshelf is published. Download the application from there.
 
-[![Download Boxshelf Beta](https://img.shields.io/badge/⬇️%20Download-Boxshelf%20Beta-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nanangel70/boxshelf-beta/releases)
+[![Download Boxshelf Beta](https://img.shields.io/badge/⬇️%20Download-Boxshelf%20Beta-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://nanangel70.github.io)
 
 Once the download has finished, open the file you saved, follow the on-screen prompts, and launch Boxshelf. If you are on Android, open the downloaded file on the handheld and confirm the prompt to install it.
 
